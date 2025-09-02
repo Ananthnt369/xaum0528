@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+<title>Kṛṣṇa | Software Developer Portfolio</title>
+<meta name="description" content="Kṛṣṇa — MCA graduate and aspiring software developer. Projects in Java, C, Python, and trading algorithms." />
+<link rel="canonical" href="https://www.example.com/" />
+<meta name="robots" content="index, follow" />
+
+
+<!-- Open Graph (social preview) -->
+<meta property="og:title" content="Kṛṣṇa | Software Developer" />
+<meta property="og:description" content="Projects, skills, and contact." />
+<meta property="og:url" content="https://www.example.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://www.example.com/og-image.jpg" />
+
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kṛṣṇa | Software Developer" />
+<meta name="twitter:description" content="Projects, skills, and contact." />
+<meta name="twitter:image" content="https://www.example.com/og-image.jpg" />
+
+
+<!-- Google Search Console (paste your verification token) -->
+<meta name="google-site-verification" content="PASTE_TOKEN_HERE" />
+
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Person",
+"name": "Kṛṣṇa",
+"jobTitle": "Software Developer",
+"url": "https://www.example.com/",
+"sameAs": [
+"https://www.linkedin.com/in/yourprofile",
+"https://github.com/yourusername"
+]
+}
+</script>
+</head>
+<body>
+<noscript>You need to enable JavaScript to run this app.</noscript>
+<div id="root"></div>
+</body>
+</html>
+User-agent: *
+Allow: /
+Sitemap: https://www.example.com/sitemap.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://www.example.com/</loc>
+<changefreq>monthly</changefreq>
+<priority>1.0</priority>
+</url>
+</urlset>
+/* /index.html 200
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
